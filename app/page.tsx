@@ -275,8 +275,8 @@ export default function Page() {
             I’m interested in machine learning for medical imaging, generative models and LLM agents, and in the
             engineering that makes them dependable. I like working along the whole path from raw data to a working
             system: preparing datasets, training models, and building the tools and tests that show whether a model
-            learned what it should. My current work asks a practical question. When a training run finishes, or an AI
-            agent says it has fixed a bug, how do we know the result is right?
+            learned what it should. My current work asks a practical question. When an AI agent says how
+            well the model it built will work, how do we know it is right?
           </p>
           <p>
             I want to work as a machine learning engineer, AI engineer or software engineer, and I’m looking for a

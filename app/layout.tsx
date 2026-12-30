@@ -19,7 +19,7 @@ const plexMono = IBM_Plex_Mono({
 })
 
 const description =
-  'Arthur (Zechuan) Lu is an M.S. Computer Science student at USC working on machine learning for medical imaging and on verifying LLM-agent repairs to training code.'
+  'Arthur (Zechuan) Lu is an M.S. Computer Science student at USC working on machine learning for medical imaging and on auditing what LLM agents claim about the models they build.'
 
 export const metadata: Metadata = {
   title: 'Arthur Lu',
