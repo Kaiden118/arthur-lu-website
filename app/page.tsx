@@ -50,18 +50,22 @@ const projects: Project[] = [
   {
     id: 'runsleuth',
     title: 'RunSleuth',
-    subtitle: 'Verifying the repairs LLM agents make to deep-learning training code',
+    subtitle: 'Auditing what LLM agents claim about the models they build',
     href: runsleuthRepository,
     period: 'Sep 2026 – present',
     summary:
-      'Training bugs are often silent: the run finishes and accuracy barely moves. When an LLM agent says it fixed one, RunSleuth checks each requirement of the task against evidence recorded while the repaired project trains, runs short probes where that evidence is missing, and then accepts the repair, rejects it or sends it to a person.',
-    facts: ['0 / 16 wrong repairs accepted', '0 / 164 correct repairs rejected', 'Best LLM reviewer: 2 / 16 wrong accepted'],
+      'An LLM agent that builds a medical image classifier also says how well it will work at a hospital it never saw. RunSleuth tests those claims: one hospital or image source is sealed before any agent runs, seven LLM agents write 196 training programs, an AI auditor judges their claims, and the sealed data are opened last.',
+    facts: [
+      '87 / 179 claims lacked supporting evidence',
+      'AI auditor passed 47 of those 87',
+      '34 / 196 programs materially overstated accuracy',
+    ],
     factsNote:
-      'Held-out test of 180 repairs written by five LLM agents for six faults in pathology and dermoscopy pipelines. Preliminary until the blind review of the labels is complete.',
+      'Pathology and dermoscopy data; one auditor, Claude Sonnet 5.6. Support was judged by two LLM readers. An earlier study verified 180 agent repairs of training code: 0 of 16 wrong ones accepted, 0 of 164 correct ones rejected, 44 sent to human review (preliminary).',
     image: {
       thumbnail: '/work/runsleuth-thumb.svg',
       full: '/work/runsleuth-overview.svg',
-      alt: 'RunSleuth v2 judges each requirement, runs probes chosen by the evidence gap, and accepts, sends to review or rejects the repair.',
+      alt: 'An LLM agent claims how well its model will do at an unseen hospital; an AI auditor judges whether the evidence supports the claim, and sealed data show whether it was true.',
     },
     tags: ['Python', 'PyTorch', 'LLM agents', 'Medical imaging'],
     links: [{ label: 'Code', href: runsleuthRepository }],
